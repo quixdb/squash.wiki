@@ -157,8 +157,8 @@ I'm using AFL with ASAN, the goal is to complete at least 1 cycle for each codec
 
     <tr>
       <td>yalz77</td>
-      <td></td>
-      <td></td>
+      <td>OK</td>
+      <td>Several issues found, <a href="https://bitbucket.org/tkatchev/yalz77/commits/07b5d3df427e981ee5cfb25094af1b731b14ed44">fixed</a>.</td>
     </tr>
 
     <tr>
@@ -182,13 +182,13 @@ I'm using AFL with ASAN, the goal is to complete at least 1 cycle for each codec
     <tr>
       <td>zpaq</td>
       <td></td>
-      <td>Several issues found, fix released.  2nd run in progress.</td>
+      <td>Several issues found, <a href="https://github.com/zpaq/zpaq/commit/176df1f453a9bcebc794bb928e5aff1c9e9d5585">fix released</a>.  2nd run in progress.</td>
     </tr>
 
     <tr>
       <td>zstd</td>
       <td></td>
-      <td>Several issues found and fixed (currently in dev branch only)</td>
+      <td>Several issues found and <a href="https://github.com/Cyan4973/zstd/commit/8f86c700cdb9190901613124100c9be4c6e69827">fixed</a></td>
     </tr>
   </tbody>
 </table>
