@@ -181,8 +181,8 @@ I'm using AFL with ASAN, the goal is to complete at least 1 cycle for each codec
 
     <tr>
       <td>zpaq</td>
-      <td></td>
-      <td>Several issues found, <a href="https://github.com/zpaq/zpaq/commit/176df1f453a9bcebc794bb928e5aff1c9e9d5585">fix released</a>.  2nd run in progress.</td>
+      <td>OK</td>
+      <td>Several issues found, <a href="https://github.com/zpaq/zpaq/commit/176df1f453a9bcebc794bb928e5aff1c9e9d5585">fix released</a>.</td>
     </tr>
 
     <tr>
