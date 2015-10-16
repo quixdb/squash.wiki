@@ -25,7 +25,7 @@ I'm using AFL with ASAN, the goal is to complete at least 1 cycle for each codec
 
     <tr>
       <td>bsc</td>
-      <td></td>
+      <td>OK</td>
       <td></td>
     </tr>
 
