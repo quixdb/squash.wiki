@@ -13,8 +13,8 @@ I'm using AFL with ASAN, the goal is to complete at least 1 cycle for each codec
   <tbody>
     <tr>
       <td>brieflz</td>
+      <td>OK</td>
       <td></td>
-      <td>Some preliminary fuzzing didn't turn up anything, but I haven't done a full run.</td>
     <tr>
 
     <tr>
