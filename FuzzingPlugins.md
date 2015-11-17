@@ -25,8 +25,8 @@ I'm using AFL with ASAN, the goal is to complete at least 1 cycle for each codec
 
     <tr>
       <td>bsc</td>
-      <td>OK</td>
       <td></td>
+      <td>Needs a patch to disable checksums</td>
     </tr>
 
     <tr>
