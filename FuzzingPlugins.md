@@ -2,6 +2,12 @@ I'm trying to make sure all plugins receive at least some attention from a fuzze
 
 I'm using AFL with ASAN, the goal is to complete at least 1 cycle for each codec.
 
+m^2 has written [a good guide](https://extrememoderate.wordpress.com/2015/11/16/fuzz-testing-compressors/) for how to do this, the process is similar for Squash.  Some additional notes:
+
+* Use a tmpfs directory.  AFL can be rough on hard drives, and given how small test cases are there isn't usually a problem with running out of RAM.
+* You can set the SQUASH_FUZZ_MODE=yes environment variable before calling the squash CLI to ask it to always succeed (unless it crashes).
+* On 64-bit Linux systems you'll probably want to use the limit_memory.sh script distributed with AFL (see the notes_for_asan.txt document, also distributed with AFL, for details).
+
 <table>
   <thead>
     <tr>
