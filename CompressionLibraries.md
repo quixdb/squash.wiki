@@ -4,6 +4,12 @@ Squash binds a lot of libraries, but not all of them.  This is an attempt to put
 
 Note that, in addition to this list, there as a [plugin-request](https://github.com/quixdb/squash/labels/plugin-request) label in the issue tracker.
 
+This list is very incomplete.  Other lists:
+
+* [CompFuzz](https://github.com/nemequ/compfuzz/wiki/Results)
+* [Large Text Compression Benchmark](http://www.mattmahoney.net/dc/text.html)
+* [lzbench](https://github.com/inikep/lzbench)
+
 <table>
   <thead>
     <tr>
