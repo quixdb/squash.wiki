@@ -65,6 +65,13 @@ Note that, in addition to this list, there as a [plugin-request](https://github.
       <td>Unidirectional, options are compile-time only</td>
     </tr>
     <tr>
+      <td><a href="https://software.intel.com/en-us/node/503340">IPP</a></td>
+      <td></td>
+      <td>Proprietary</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/inikep/lz5">LZ5</a></td>
       <td></td>
       <td>BSD</td>
@@ -72,11 +79,32 @@ Note that, in addition to this list, there as a [plugin-request](https://github.
       <td>Should be trivial, just copy the LZ4 plugin and make some minor changes</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/anthrotype/lzcomp/tree/master/mtx">lzcomp</a></td>
+      <td></td>
+      <td>MTX</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
       <td><a href="http://www.matcode.com/lzmat.htm">LZMAT</a></td>
       <td></td>
       <td>GPL</td>
       <td></td>
       <td>Writes outside provided buffers, author unresponsive to bug reports</td>
+    </tr>
+    <tr>
+      <td><a href="http://www.oberhumer.com/products/lzo-professional/">LZO Professional</a></td>
+      <td></td>
+      <td>Proprietary</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><a href="https://sites.google.com/site/powturbo/">LzTurbo</a></td>
+      <td></td>
+      <td>Proprietary</td>
+      <td></td>
+      <td></td>
     </tr>
     <tr>
       <td><a href="https://github.com/mathieuchartier/mcm">MCM</a></td>
@@ -91,6 +119,13 @@ Note that, in addition to this list, there as a [plugin-request](https://github.
       <td>X11</td>
       <td>zlib</td>
       <td>Compression-only</td>
+    </tr>
+    <tr>
+      <td><a href="http://www.radgametools.com/oodle.htm">Oodle</a></td>
+      <td></td>
+      <td>Proprietary</td>
+      <td></td>
+      <td></td>
     </tr>
     <tr>
       <td><a href="https://github.com/google/zopfli">Zopfli</a></td>
