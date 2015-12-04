@@ -120,6 +120,13 @@ This list is very incomplete.  Other lists:
       <td>API needs work</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/richgel999/miniz">miniz</a></td>
+      <td></td>
+      <td>Public Domain</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
       <td><a href="http://1wt.eu/projects/libslz/">SLZ</a></td>
       <td><a href="https://github.com/quixdb/squash/issues/172">172</a></td>
       <td>X11</td>
