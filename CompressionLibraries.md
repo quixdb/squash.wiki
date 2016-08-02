@@ -138,7 +138,7 @@ This list is very incomplete.  Other lists:
       <td></td>
       <td>GPLv2</td>
       <td></td>
-      <td></td>
+      <td>Requires known decompressed size, but a wrapper would make it incompatible with other implementations.</td>
     </tr>
     <tr>
       <td><a href="http://msdn.microsoft.com/en-us/library/windows/hardware/ff552127%28v=vs.85%29.aspx">Windows API</a></td>
