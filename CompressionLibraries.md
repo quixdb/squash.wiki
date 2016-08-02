@@ -50,13 +50,6 @@ This list is very incomplete.  Other lists:
       <td>No real API</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/ebiggers/libdeflate">libdeflate</a></td>
-      <td><a href="https://github.com/quixdb/squash/issues/171">171</a></td>
-      <td>Public Domain</td>
-      <td>zlib</td>
-      <td></td>
-    </tr>
-    <tr>
       <td><a href="http://freearc.org/Research.aspx">FreeArc</a></td>
       <td><a href="https://github.com/quixdb/squash/issues/18">18</a></td>
       <td>GPLv2</td>
